@@ -7,7 +7,7 @@ using System.Windows.Forms;
 
 namespace Sistem_Perpustakaan_No_AI
 {
-    public partial class FrmPeminjaman : Form
+    public class FrmPeminjaman : Form
     {
         private ComboBox cmbMember;
         private ComboBox cmbBook;

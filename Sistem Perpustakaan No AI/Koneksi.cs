@@ -1,7 +1,7 @@
 ﻿
 using System.Data.SqlClient;
 
-namespace SistemPerpustakaan
+namespace Sistem_Perpustakaan_No_AI
 {
     internal class Koneksi
     {

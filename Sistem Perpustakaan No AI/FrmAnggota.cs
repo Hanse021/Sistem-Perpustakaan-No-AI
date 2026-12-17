@@ -5,9 +5,9 @@ using System.Data.SqlClient;
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace SistemPerpustakaan
+namespace Sistem_Perpustakaan_No_AI
 {
-    public partial class FrmAnggota : Form
+    public class FrmAnggota : Form
     {
         private TextBox txtMemberCode;
         private TextBox txtFullName;

@@ -5,9 +5,9 @@ using System.Data.SqlClient;
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace SistemPerpustakaan
+namespace Sistem_Perpustakaan_No_AI
 {
-    public partial class FrmPengembalian : Form
+    public class FrmPengembalian : Form
     {
         private DataGridView dgvLoans;
         private Label lblLoanInfo;

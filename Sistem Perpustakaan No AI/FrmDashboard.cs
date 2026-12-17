@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SistemPerpustakaan_No_AI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -24,52 +25,44 @@ namespace Sistem_Perpustakaan_No_AI
         }
         private void CreateDashboard()
         {
-            //tombol buku
             btnBuku.Click += (sender, e) =>
             {
                 using (FrmBuku form = new FrmBuku())
-                    form.ShowDialog(this);
-            };
-
-            //tombol anggota
-            btnAnggota.Click += (sender, e) =>
-            {
-                using (FrmAnggota form = new FrmAnggota())
-                    form.ShowDialog(this);
-            };
-            btnPeminjaman.Click += (sender, e) =>
-            {
-                using (FrmPeminjaman form = new FrmPeminjaman())
-                    form.ShowDialog(this);
-            };
-            btnPengembalian.Click += (sender, e) =>
-            {
-                using (FrmPengembalian form = new FrmPengembalian())
-                    form.ShowDialog(this);
-            };
-           
-            btnBukti.Click += (sender, e) =>
-            {
-                using (FrmBuktiTransaksi form =
-                    new FrmBuktiTransaksi())
                 {
                     form.ShowDialog(this);
                 }
             };
-            this.Controls.AddRange(new Control[]
+
+            btnAnggota.Click += (sender, e) =>
             {
-                btnBuku,
-                btnAnggota,
-                btnPeminjaman,
-                btnPengembalian,
-                btnPembayaran,
-                btnBukti
-            });
+                using (FrmAnggota form = new FrmAnggota())
+                {
+                    form.ShowDialog(this);
+                }
+            };
+
+            btnPeminjaman.Click += (sender, e) =>
+            {
+                using (FrmPeminjaman form = new FrmPeminjaman())
+                {
+                    form.ShowDialog(this);
+                }
+            };
+
+            btnPengembalian.Click += (sender, e) =>
+            {
+                using (FrmPengembalian form = new FrmPengembalian())
+                {
+                    form.ShowDialog(this);
+                }
+            };
+
+            
+
             btnExit.Click += (sender, e) =>
             {
                 Application.Exit();
             };
-
         }
 
         private void btnBuku_Click(object sender, EventArgs e)
@@ -91,6 +84,8 @@ namespace Sistem_Perpustakaan_No_AI
         {
 
         }
+
+        
     }
 }
 

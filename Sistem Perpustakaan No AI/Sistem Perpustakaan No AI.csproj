@@ -46,54 +46,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
-    </Compile>
     <Compile Include="FrmAnggota.cs">
       <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmAnggota.Designer.cs">
-      <DependentUpon>FrmAnggota.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FrmBuktiTransaksi.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmBuktiTransaksi.Designer.cs">
-      <DependentUpon>FrmBuktiTransaksi.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmBuku.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmBuku.Designer.cs">
-      <DependentUpon>FrmBuku.cs</DependentUpon>
-    </Compile>
     <Compile Include="FrmDashboard.cs">
       <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmDashboard.Designer.cs">
-      <DependentUpon>FrmDashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmPeminjaman.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmPeminjaman.Designer.cs">
-      <DependentUpon>FrmPeminjaman.cs</DependentUpon>
-    </Compile>
     <Compile Include="FrmPengembalian.cs">
       <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FrmPengembalian.Designer.cs">
-      <DependentUpon>FrmPengembalian.cs</DependentUpon>
     </Compile>
     <Compile Include="Koneksi.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="FrmBuku.resx">
       <DependentUpon>FrmBuku.cs</DependentUpon>
     </EmbeddedResource>

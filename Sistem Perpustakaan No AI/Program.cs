@@ -1,8 +1,8 @@
-﻿using Sistem_Perpustakaan_No_AI;
+﻿
 using System;
 using System.Windows.Forms;
 
-namespace SistemPerpustakaan
+namespace Sistem_Perpustakaan_No_AI
 {
     internal static class Program
     {
