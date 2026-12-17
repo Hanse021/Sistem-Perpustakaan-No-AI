@@ -133,7 +133,7 @@ namespace Sistem_Perpustakaan_No_AI
                     DataGridViewAutoSizeColumnsMode.Fill
             };
 
-            AddGridColumn("LoanId", "LoanId", 0, true);
+            AddGridColumn("LoanId", "LoanId", 10, true);
             AddGridColumn("LoanCode", "Kode Pinjam", 18);
             AddGridColumn("MemberName", "Nama Anggota", 22);
             AddGridColumn("BookTitle", "Judul Buku", 25);
